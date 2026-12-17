@@ -1,2 +1,3 @@
 Estoy aprendiendo a utilizar Git y GitHub.
 Mi segundo aprendizaje es trabajar con ramas en Git.
+Estoy aprendiendo a trabajar con ramas y fusiones en Git.
